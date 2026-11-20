@@ -1,0 +1,21 @@
+ID,VehicleType,BatteryCapacity_kWh,SummerConsumption_kWh,WinterConsumption_kWh,arrival_time,leaving_time
+EV01,Renault Zoe,52,7.2,9.1,7,16
+EV02,Volkswagen ID.3,58,8.1,10.4,8,17
+EV03,Tesla Model 3,60,10.0,12.6,8,18
+EV04,Nissan Leaf,40,6.5,8.1,9,17
+EV05,Hyundai Kona Electric,64,9.3,11.8,7,16
+EV06,Kia Niro EV,64,8.8,11.0,8,17
+EV07,Renault Zoe,52,7.6,9.6,9,18
+EV08,Volkswagen ID.3,58,9.1,11.5,8,17
+EV09,Tesla Model 3,60,11.0,13.8,9,18
+EV10,Nissan Leaf,40,6.8,8.7,7,16
+EV11,Hyundai Kona Electric,64,9.5,12.0,8,18
+EV12,Kia Niro EV,64,10.2,12.9,9,18
+EV13,Volkswagen ID.3,58,8.3,10.6,7,16
+EV14,Tesla Model 3,60,9.8,12.4,8,17
+EV15,Renault Zoe,52,6.9,8.9,9,18
+EV16,Nissan Leaf,40,7.2,9.4,8,17
+EV17,Hyundai Kona Electric,64,10.4,13.1,8,17
+EV18,Volkswagen ID.3,58,8.5,10.8,9,18
+EV19,Kia Niro EV,64,9.6,12.2,7,16
+EV20,Tesla Model 3,60,10.8,13.5,9,18
