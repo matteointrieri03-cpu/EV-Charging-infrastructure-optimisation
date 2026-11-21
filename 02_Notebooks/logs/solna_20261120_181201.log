@@ -1,0 +1,13 @@
+======================================
+SOLNA EV CHARGING OPTIMIZATION
+======================================
+Start: 2026-11-20T18:12:01 CET
+Host: student-shell-1.sys.kth.se
+Python: /home/i/n/intrieri/miniforge3/bin/python
+Solver threads: 2
+CPU time soft limit: unlimited
+======================================
+Traceback (most recent call last):
+  File "/afs/kth.se/home/i/n/intrieri/EV-Charging-infrastructure-optimisation/02_Notebooks/solna_optimization.py", line 13, in <module>
+    from IPython.display import display
+ModuleNotFoundError: No module named 'IPython'
