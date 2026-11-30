@@ -3,7 +3,7 @@ set -Eeuo pipefail
 
 cd "$HOME/EV-Charging-infrastructure-optimisation/02_Notebooks"
 : "${SOLNA_BACKUP_DIR:?Set SOLNA_BACKUP_DIR to the verified timestamped backup folder before launching}"
-export SOLNA_SOURCE="${SOLNA_SOURCE:-solna_optimization.py}"
+export SOLNA_SOURCE="${SOLNA_SOURCE:-solna_annual.py}"
 
 # KTH conda environment; base shell may not initialize conda.
 if [[ -f "$HOME/miniforge3/etc/profile.d/conda.sh" ]]; then
@@ -28,6 +28,8 @@ export MALLOC_ARENA_MAX=2
 # Local disk for Gurobi node files; do not fill the limited AFS home quota.
 export GRB_NODEFILE_DIR="/tmp/${USER}_solna_gurobi_nodes_30_11"
 mkdir -p "$GRB_NODEFILE_DIR" logs
+# Exact environment variable referenced by solna_annual.py
+export SOLNA_NODEDIR="$GRB_NODEFILE_DIR"
 
 # Removing process *virtual* memory limits cannot increase physical RAM (15 GiB).
 ulimit -t unlimited || true
