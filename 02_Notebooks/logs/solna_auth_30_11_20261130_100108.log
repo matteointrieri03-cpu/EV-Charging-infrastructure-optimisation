@@ -1,0 +1,77 @@
+[AUTH] Kerberos renewal attempt successful: 2026-11-30T10:31:08+01:00
+Credentials cache: FILE:/tmp/krb5cc_2466371_ISqrLB
+        Principal: intrieri@KTH.SE
+
+  Issued                Expires             Flags    Principal
+Nov 30 10:31:08 2026  Dec  1 10:31:08 2026  FRAT   krbtgt/KTH.SE@KTH.SE
+Nov 30 10:31:08 2026  Dec  1 10:31:08 2026  FRAT   afs/kth.se@KTH.SE
+
+Tokens held by the Cache Manager:
+
+User's (AFS ID 2466371) rxkad tokens for kth.se [Expires Dec  1 10:31]
+   --End of list--
+[AUTH] Kerberos renewal attempt successful: 2026-11-30T11:01:08+01:00
+Credentials cache: FILE:/tmp/krb5cc_2466371_ISqrLB
+        Principal: intrieri@KTH.SE
+
+  Issued                Expires             Flags    Principal
+Nov 30 11:01:08 2026  Dec  1 11:01:08 2026  FRAT   krbtgt/KTH.SE@KTH.SE
+Nov 30 11:01:08 2026  Dec  1 11:01:08 2026  FRAT   afs/kth.se@KTH.SE
+
+Tokens held by the Cache Manager:
+
+User's (AFS ID 2466371) rxkad tokens for kth.se [Expires Dec  1 11:01]
+   --End of list--
+[AUTH] Kerberos renewal attempt successful: 2026-11-30T11:31:08+01:00
+Credentials cache: FILE:/tmp/krb5cc_2466371_ISqrLB
+        Principal: intrieri@KTH.SE
+
+  Issued                Expires             Flags    Principal
+Nov 30 11:31:08 2026  Dec  1 11:31:08 2026  FRAT   krbtgt/KTH.SE@KTH.SE
+Nov 30 11:31:08 2026  Dec  1 11:31:08 2026  FRAT   afs/kth.se@KTH.SE
+
+Tokens held by the Cache Manager:
+
+User's (AFS ID 2466371) rxkad tokens for kth.se [Expires Dec  1 11:31]
+   --End of list--
+[WARN] kinit -R FAILED: 2026-11-30T12:01:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-11-30T12:31:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-11-30T13:01:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-11-30T13:31:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-11-30T14:01:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-11-30T14:31:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-11-30T15:01:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-11-30T15:31:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-11-30T16:01:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-11-30T16:31:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-11-30T17:01:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-11-30T17:31:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-11-30T18:01:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-11-30T18:31:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-11-30T19:01:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-11-30T19:31:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-11-30T20:01:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-11-30T20:31:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-11-30T21:01:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-11-30T21:31:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-11-30T22:01:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-11-30T22:31:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-11-30T23:01:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-11-30T23:31:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-12-01T00:01:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-12-01T00:31:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-12-01T01:01:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-12-01T01:31:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-12-01T02:01:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-12-01T02:31:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-12-01T03:01:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-12-01T03:31:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-12-01T04:01:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-12-01T04:31:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-12-01T05:01:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-12-01T05:31:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-12-01T06:01:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-12-01T06:31:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-12-01T07:01:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-12-01T07:31:08+01:00: ticket may be nonrenewable/expired; check manually.
+[WARN] kinit -R FAILED: 2026-12-01T08:01:08+01:00: ticket may be nonrenewable/expired; check manually.

@@ -7,7 +7,7 @@
 
 # ### Library imports
 
-# In[ ]:
+# In[1]:
 
 
 import pandas as pd
@@ -47,8 +47,8 @@ Max_SoC_constraint = 0.8
 Max_total_power = 30             # kW, to update, 50 A three-phase connection approximately 35 kVA at 400 V
 Max_export_power = 20            # kW, provisional assumption
 
-max_charger_bays_in_parking_lot = 40  # number of physical bays that could have chargers, change to total number of vehicles
-min_number_of_chargers = 1
+max_charger_bays_in_parking_lot = 20  # number of physical bays that could have chargers, change to total number of vehicles
+min_number_of_chargers = 6
 
 # Economic parameters
 
@@ -69,7 +69,7 @@ solver_messages = True
 
 # ### Time Series
 
-# In[ ]:
+# In[3]:
 
 
 # Time series
@@ -229,7 +229,7 @@ PV_discount_rate = 0.065  # Assumed discount rate
 
 # ### EV Fleet Schedule Import
 
-# In[ ]:
+# In[4]:
 
 
 vehicle_file = Path('../02_Notebooks/ev_fleet_schedule.csv')  # change file with output from EV_Fleet_Schedule with correct path
@@ -264,7 +264,7 @@ display(df_vehicles.head())
 
 # ### Optimization Model
 
-# In[ ]:
+# In[5]:
 
 
 def run_market_optimization(number_of_chargers, V, downtime_duration, selected_steps=None):
@@ -877,7 +877,7 @@ def run_market_optimization(number_of_chargers, V, downtime_duration, selected_s
 # ### test: maximum number of chargers
 # 
 
-# In[ ]:
+# In[6]:
 
 
 # Maximum physical chargers 
@@ -889,7 +889,7 @@ def run_market_optimization(number_of_chargers, V, downtime_duration, selected_s
 #print('Net AEC (EUR/year):', results_test['Net_AEC'])
 
 
-# In[ ]:
+# In[7]:
 
 
 # function to export the hourly results for the graphs
@@ -970,7 +970,7 @@ def export_hourly_results(result, filename):
 # 
 # 
 
-# In[ ]:
+# In[8]:
 
 
 output_dir = Path("../03_outputs")
@@ -1158,7 +1158,31 @@ def run_sensitivity_analysis(downtime_duration, scenario_name):
 
 # ## Tests on shorter periods
 
-# In[ ]:
+# In[9]:
+
+
+# Input checks before running the optimisation
+
+print("Vehicles:", len(V))
+print("Maximum chargers:", max_number_of_chargers)
+print("Installed PV capacity:",
+      PV_capacity_per_parking * len(V), "kWp")
+
+print("\nMissing hourly data:")
+print(
+    df_time[
+        ["el_spot_price", "PV_Capacity_1kW"]
+    ].isna().sum()
+)
+
+assert len(V) == 60
+assert df_time["el_spot_price"].notna().all()
+assert df_time["PV_Capacity_1kW"].notna().all()
+
+print("\nInput checks passed.")
+
+
+# In[10]:
 
 
 # Representative-week tests: winter and summer
@@ -1205,10 +1229,17 @@ for season_name, (start, end) in test_periods.items():
 
 # No downtime after disconnecting/reassigning a port
 
-scenario_1_results = run_sensitivity_analysis(
-    downtime_duration=0,
-    scenario_name='Scenario 1 - no downtime'
+# Scenario 1 already completed: load saved results
+scenario_1_results = pd.read_csv(
+    output_dir / "solna_scenario_1___no_downtime_sensitivity.csv"
 )
+
+print("Scenario 1 loaded:", len(scenario_1_results), "configurations")
+
+#scenario_1_results = run_sensitivity_analysis(
+    #downtime_duration=0,
+    #scenario_name='Scenario 1 - no downtime'
+#)
 
 
 # ## Scenario 2 - downtime 1 hour
