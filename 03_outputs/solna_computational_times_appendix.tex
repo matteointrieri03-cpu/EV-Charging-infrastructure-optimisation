@@ -1,0 +1,43 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.13}
+\caption{Tempi di risoluzione di Gurobi per configurazione e scenario (s).}
+\label{tab:solna_solver_times}
+\begin{tabular}{r r r r}
+\toprule
+Chargers $N$ & Scenario 1 (0 h) & Scenario 2 (1 h) & Scenario 3 (2 h) \\
+\midrule
+30 & 30.85 & 53.26 & 73.12 \\
+29 & 30.98 & 53.13 & 72.49 \\
+28 & 31.25 & 57.69 & 90.30 \\
+27 & 31.56 & 54.49 & 171.64 \\
+26 & 31.07 & 55.06 & 179.99 \\
+25 & 31.17 & 55.43 & 208.98 \\
+24 & 31.34 & 58.87 & 269.32 \\
+23 & 31.05 & 62.08 & 332.61 \\
+22 & 31.08 & 72.10 & 374.96 \\
+21 & 31.01 & 83.85 & 634.40 \\
+20 & 30.82 & 83.76 & 974.63 \\
+19 & 31.60 & 144.30 & 1033.23 \\
+18 & 30.87 & 194.63 & 1483.76 \\
+17 & 31.08 & 492.61 & 2850.13 \\
+16 & 31.84 & 458.04 & 4344.46 \\
+15 & 31.93 & 706.59 & 16987.68 \\
+14 & 31.32 & 1066.25 & 37761.44 \\
+13 & 35.70 & 2292.19 & -- \\
+12 & 59.38 & 4346.40 & -- \\
+11 & 105.34 & 26481.15 & -- \\
+10 & 150.05 & -- & -- \\
+9 & 217.53 & -- & -- \\
+8 & 488.15 & -- & -- \\
+7 & 1308.12 & -- & -- \\
+6 & 5460.02 & -- & -- \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+\par\raggedright\scriptsize
+\emph{Note:} sono riportati i tempi di risoluzione comunicati da Gurobi,
+non il tempo totale di preparazione del modello ed esportazione dei file.
+-- = configurazione senza checkpoint Optimal; n.d. = checkpoint presente, tempo non recuperabile dai log.
+\end{table}
