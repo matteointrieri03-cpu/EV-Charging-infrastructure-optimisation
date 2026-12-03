@@ -1,0 +1,50 @@
+[RUN START] 2026-12-02T16:07:35+01:00 | host=student-shell-1.sys.kth.se | workdir=/home/i/n/intrieri/EV-Charging-infrastructure-optimisation/02_Notebooks
+[MODEL] solna_annual_soc.py
+[LOG] logs/solna_soc_20261202_160735.log
+[NODEDIR] /tmp/solna_nodes_intrieri_5vA4Nd
+[ENV] Python: /home/i/n/intrieri/miniforge3/envs/solna_ev/bin/python
+Python 3.11.18
+[LIMITS]
+core file size          (blocks, -c) 0
+data seg size           (kbytes, -d) unlimited
+scheduling priority             (-e) 0
+file size               (blocks, -f) unlimited
+pending signals                 (-i) 63471
+max locked memory       (kbytes, -l) 65536
+max memory size         (kbytes, -m) unlimited
+open files                      (-n) 1048576
+pipe size            (512 bytes, -p) 8
+POSIX message queues     (bytes, -q) 819200
+real-time priority              (-r) 0
+stack size              (kbytes, -s) 8192
+cpu time               (seconds, -t) unlimited
+max user processes              (-u) 63471
+virtual memory          (kbytes, -v) unlimited
+file locks                      (-x) unlimited
+[RAM]
+              total        used        free      shared  buff/cache   available
+Mem:           15Gi       1.5Gi       9.5Gi       1.0Mi       4.6Gi        13Gi
+Swap:         1.0Gi          0B       1.0Gi
+[TMP DISK]
+Filesystem                Size  Used Avail Use% Mounted on
+/dev/mapper/vg00-lv_root   44G   29G   14G  68% /
+[AFS QUOTA]
+Volume Name                    Quota       Used %Used   Partition
+home.u1yjpff4                5000000    4156702   83%         28%  
+[AUTH]
+Credentials cache: FILE:/tmp/krb5cc_2466371_7Ztm6Y
+        Principal: intrieri@KTH.SE
+
+  Issued                Expires             Flags    Principal
+Dec  2 16:07:01 2026  Dec  3 16:07:01 2026  RIA    krbtgt/KTH.SE@KTH.SE
+Dec  2 16:07:35 2026  Dec  3 16:07:01 2026  RAT    afs/kth.se@KTH.SE
+
+Tokens held by the Cache Manager:
+
+User's (AFS ID 2466371) rxkad tokens for kth.se [Expires Dec  3 16:07]
+   --End of list--
+Traceback (most recent call last):
+  File "<stdin>", line 29, in <module>
+AssertionError
+
+[RUN END] exit=1 at 2026-12-02T16:07:40+01:00

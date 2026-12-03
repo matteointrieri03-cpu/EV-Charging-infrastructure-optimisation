@@ -19,6 +19,7 @@ import tempfile
 import time
 import gurobipy as gp
 from IPython.display import display
+import os
 
 # %% Notebook cell 4
 # parameters
@@ -36,8 +37,8 @@ Min_SoC_constraint = 0.2
 Max_SoC_constraint = 0.8
 
 # Grid connection
-Max_total_power = 43             # kW, to update, 63 A three-phase connection approximately 35 kVA at 400 V
-Max_export_power = 43            # kW, assumption same as import
+Max_total_power = 86             # kW, to update, 125 A three-phase connection  at 400 V
+Max_export_power = 86            # kW, assumption same as import
 
 # run all scenarios from 30 chargers
 max_charger_bays_in_parking_lot = 30  # number of physical bays that could have chargers
@@ -224,7 +225,7 @@ vehicle_file = Path('../02_Notebooks/ev_fleet_schedule.csv')  # change file with
 df_vehicles = pd.read_csv(vehicle_file)
 
 # UPDATED: Monday arrival SoC is a seasonal, vehicle-specific fraction in the fleet CSV.
-for column in ("SummerInitial_SoC_monday", "WinterInitial_SoC_monday"):
+for column in ("Start_SoC_monday",):
     if column not in df_vehicles.columns:
         raise ValueError(f"Missing column in ev_fleet_schedule.csv: {column}")
     df_vehicles[column] = pd.to_numeric(df_vehicles[column], errors="raise")
@@ -250,7 +251,7 @@ battery_capacity_dict = (df_vehicles.set_index('ID')['BatteryCapacity_kWh']).to_
 summer_consumption_dict = (df_vehicles.set_index('ID')['SummerConsumption_kWh']).to_dict()  # kWh/day
 winter_consumption_dict = (df_vehicles.set_index('ID')['WinterConsumption_kWh']).to_dict()  # kWh/day
 # vehicle-specific Monday initial SoC, as fractions of nominal capacity.
-initial_soc_monday_dict = df_vehicles.set_index('ID')['start_soc_monday'].to_dict()
+initial_soc_monday_dict = df_vehicles.set_index('ID')['Start_SoC_monday'].to_dict()
 arrival_time_dict = df_vehicles.set_index('ID')['arrival_time'].astype(int).to_dict()
 leaving_time_dict = df_vehicles.set_index('ID')['leaving_time'].astype(int).to_dict()
 

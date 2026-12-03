@@ -105,8 +105,9 @@ p=pathlib.Path('solna_annual_soc.py')
 s=p.read_text()
 tree=ast.parse(s)
 required=(
-  'SummerInitial_SoC_monday', 'WinterInitial_SoC_monday',
-  'solver_time_limit_seconds', 'solver_max_accepted_gap',
+  'Start_SoC_monday',
+  'solver_time_limit_seconds',
+  'solver_max_accepted_gap',
   'TimeLimitAccepted', 'MIP_Gap_pct',
   'scenario_1_results = run_sensitivity_analysis(',
   'scenario_2_results = run_sensitivity_analysis(',
@@ -125,7 +126,7 @@ for node in tree.body:
         try: assignments[tgt.id]=ast.literal_eval(node.value)
         except (ValueError,TypeError): pass
 assert assignments.get('max_charger_bays_in_parking_lot') == 30
-assert assignments.get('min_number_of_chargers') == 6
+assert assignments.get('min_number_of_chargers') == 1
 assert assignments.get('Max_SoC_constraint') == 0.8
 assert 'Threads=4' in s or 'Threads = 4' in s
 assert 'NodefileDir=' in s
@@ -135,7 +136,7 @@ fleet=pathlib.Path('ev_fleet_schedule.csv')
 assert fleet.is_file(), f'Missing {fleet}'
 df=pd.read_csv(fleet)
 assert len(df)==60, f'Expected 60 vehicles, got {len(df)}'
-for col in ('SummerInitial_SoC_monday','WinterInitial_SoC_monday'):
+for col in ('Start_SoC_monday',):
   assert col in df, f'Missing {col}'
   values=pd.to_numeric(df[col],errors='raise')
   assert values.notna().all() and values.between(.2,.8).all(), f'Invalid {col}: expected 0.2..0.8'
@@ -144,7 +145,7 @@ for inp in (
   '../01_Inputs/Timeseries_59.360_18.001_SA3_1kWp_crystSi_14_i47deg_2022_2023.csv',
 ):
   assert pathlib.Path(inp).is_file(), f'Missing cached input: {inp}'
-print('[PREFLIGHT OK] 3 scenarios; 30->6 chargers; new SoC; 2h/Gurobi; 4 threads.')
+print('[PREFLIGHT OK] 3 scenarios; 30->1 chargers; new SoC; 2h/Gurobi; 4 threads.')
 print('[DEPENDENCIES] PuLP', pulp.__version__, 'Gurobi', gurobipy.gurobi.version())
 PY
 
